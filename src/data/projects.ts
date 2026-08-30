@@ -602,6 +602,15 @@ export const projects: Project[] = [
         },
       ],
       },
+      {
+      heading: 'Research Poster',
+      body:
+        'This work was presented at SICB 2026 as part of our research on ultra-high-speed Fourier Light Field Microscopy for measuring microscale deformation in trap-jaw ants.',
+      download: {
+        label: '↓ Download SICB 2026 Poster',
+        src: '/portfolio/images/antmodel/SICB_2026_Poster.pdf',
+      },
+      },
     ],
     
     gallery: [
@@ -620,12 +629,8 @@ export const projects: Project[] = [
         src: '/portfolio/images/antmodel/RevExp_OpticalRig.mp4',
         caption: 'Assembly Animation',
       },
-      {
-        type: 'pdf',
-        src: '/documents/cystoscope-poster.pdf',
-        caption: 'Final project poster',
-      },
     ],
+    
   },
 ];
 

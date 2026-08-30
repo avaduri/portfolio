@@ -87,7 +87,7 @@ export default function Resume() {
         />
         {/* ✏️ EDIT: Make sure resume.pdf is in your /public folder */}
         <a
-          href={'portfolio/AbhinavVaduri_Resume.pdf'}
+          href={RESUME_PATH}
           download="AbhinavVaduri_Resume.pdf"
           className="btn-primary shrink-0 self-start"
           aria-label="Download resume PDF"

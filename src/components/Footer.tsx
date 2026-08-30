@@ -74,7 +74,7 @@ export default function Footer() {
 
         <div className="section-divider mt-8 pt-6">
           <p className="text-xs text-slate-400 font-mono">
-            © {year} Your Name. All rights reserved.
+            © {year} Abhinav Vaduri. All rights reserved.
           </p>
         </div>
       </div>
